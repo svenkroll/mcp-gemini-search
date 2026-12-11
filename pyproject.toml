@@ -19,7 +19,7 @@ dependencies = [
     "pydantic==2.14.4",
     "pydantic-settings==2.16.4",
     "starlette==1.10.0",
-    "uvicorn==0.54.0",
+    "uvicorn==0.56.0",
 ]
 
 [project.scripts]
