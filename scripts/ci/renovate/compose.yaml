@@ -4,4 +4,4 @@
 # The service is never started by Compose.
 services:
   renovate:
-    image: ghcr.io/renovatebot/renovate:45.20.3@sha256:731131c219dc081c62a06d9f17e30de9343c487a78dc2ac6eb577fcab527f9c5
+    image: ghcr.io/renovatebot/renovate:45.30.2@sha256:7215aa08c5882b90594b9925917f2e602139596b09c519674b35b3fd7749a1e7
